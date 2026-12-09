@@ -209,23 +209,12 @@ export const personalProjectsData = [
   },
   {
     color: "#060010",
-    title: "Sampai: Nag-Until-Done Reminders",
-    description: "A reminder app for Android that keeps ringing until you tap Done. Offline, no account, in English, Malay and Indonesian.",
+    title: "Jadual: Weekly Timetable",
+    description: "An Android weekly timetable for students and working adults: type it once and see it as home-screen widgets and a lock-screen wallpaper. Offline, no account, no ads, in English, Malay and Indonesian. Live on Google Play with 500+ downloads.",
     label: "Own Product",
     tech: ['Flutter', 'Kotlin', 'Android'],
-    period: '2026',
-    highlights: ['Reminder App', 'Lock-Screen Alert', 'Widgets'],
-    internal: 'sampai',
-    href: 'https://haziqlucii.github.io/sampai-site/'
-  },
-  {
-    color: "#060010",
-    title: "Jadual: Class Timetable",
-    description: "An Android class timetable for students: type it once and see it as home-screen widgets and a lock-screen wallpaper. Offline, no account, in English, Malay and Indonesian.",
-    label: "Own Product",
-    tech: ['Flutter', 'Kotlin', 'Android'],
-    period: '2026',
-    highlights: ['Timetable App', 'Lock-Screen Wallpaper', 'Widgets'],
+    period: '2026 - Present',
+    highlights: ['Live on Google Play', '500+ Downloads', 'Lock-Screen Wallpaper', 'Widgets'],
     internal: 'jadual',
     href: 'https://haziqlucii.github.io/jadual-site/'
   },

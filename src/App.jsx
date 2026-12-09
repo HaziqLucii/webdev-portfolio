@@ -97,14 +97,6 @@ const HARO_SLIDES = [
   { src: '/haro/workflow.jpg', tag: 'haro. workflow', caption: 'Plan → scout → build → refute, its own model per step' },
 ]
 
-const SAMPAI_PHONES = [
-  { src: '/sampai/reliability.jpg', tag: 'Setup', caption: 'A real 10-second test ring proves the phone can be woken' },
-  { src: '/sampai/create.jpg', tag: 'Create', caption: 'Title, a time chip, Save' },
-  { src: '/sampai/alert.jpg', tag: 'Lock screen', caption: 'Ignored? It rings again (screenshot showing the app alerting for the 4th time)' },
-  { src: '/sampai/home.jpg', tag: 'Due', caption: 'Everything due, grouped by day' },
-  { src: '/sampai/widgets.jpg', tag: 'Widgets', caption: 'Next up and Upcoming on the home screen' },
-]
-
 const JADUAL_PHONES = [
   { src: '/jadual/week.jpg', tag: 'Week', caption: 'Sixteen classes, typed once, each subject in its own highlighter' },
   { src: '/jadual/today.jpg', tag: 'Today', caption: 'The class you are in, the next one, and the free gap between' },
@@ -436,7 +428,7 @@ export default function Home() {
 
   useEffect(() => {
     const onScroll = () => {
-      const ids = ['home', 'about', 'projects', 'haro', 'sampai', 'jadual', 'kuroshima', 'skills', 'contact']
+      const ids = ['home', 'about', 'projects', 'haro', 'jadual', 'kuroshima', 'skills', 'contact']
       const y = window.scrollY + 100
       for (const id of ids) {
         const el = document.getElementById(id)
@@ -1077,54 +1069,6 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════════════ */}
-      {/* SAMPAI - Android app                           */}
-      {/* ══════════════════════════════════════════════ */}
-      <section id="sampai" className="px-5 py-24 relative border-t-4 border-border" style={{ background: 'var(--accent-cream)' }}>
-        <div className="max-w-6xl mx-auto">
-
-          <div className="flex items-center gap-3 mb-6 flex-wrap">
-            <Sticker rotate={2} bg="var(--accent-sky)">Android · Flutter + Kotlin</Sticker>
-            <Sticker rotate={-2} bg="var(--accent-lavender)">Own Product</Sticker>
-          </div>
-          <motion.h2
-            initial={{ opacity: 0, x: -16 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="font-display lowercase leading-[0.85] mb-4"
-            style={{ fontSize: 'clamp(44px, 12vw, 140px)', letterSpacing: '-0.03em' }}
-          >
-            sampai<span style={{ color: 'var(--main)', WebkitTextStroke: '2px var(--border)' }}>.</span>
-          </motion.h2>
-          <motion.p
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-sm md:text-lg max-w-2xl mb-6 leading-relaxed font-bold"
-          >
-            A reminder app that keeps ringing until you tap Done.
-          </motion.p>
-          <div className="flex flex-wrap gap-3 mb-10">
-            <a
-              href="https://haziqlucii.github.io/sampai-site/"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ background: 'var(--main)', color: 'var(--main-foreground)' }}
-              className="inline-flex items-center gap-2 border-2 border-border shadow-shadow px-4 py-2 text-xs tracking-[0.15em] uppercase font-black hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none transition-all"
-            >
-              Visit the landing page <ArrowUpRight size={14} />
-            </a>
-            <span className="inline-flex items-center border-2 border-border px-4 py-2 text-xs tracking-[0.15em] uppercase font-black" style={{ background: 'var(--secondary-background)' }}>
-              Coming soon to Google Play
-            </span>
-          </div>
-
-          <FloatingPhones phones={SAMPAI_PHONES} />
-        </div>
-      </section>
-
-      {/* ══════════════════════════════════════════════ */}
       {/* JADUAL - Android app                           */}
       {/* ══════════════════════════════════════════════ */}
       <section id="jadual" className="px-5 py-24 relative border-t-4 border-border">
@@ -1163,9 +1107,15 @@ export default function Home() {
             >
               Visit the landing page <ArrowUpRight size={14} />
             </a>
-            <span className="inline-flex items-center border-2 border-border px-4 py-2 text-xs tracking-[0.15em] uppercase font-black" style={{ background: 'var(--secondary-background)' }}>
-              Coming soon to Google Play
-            </span>
+            <a
+              href="https://play.google.com/store/apps/details?id=io.github.haziqlucii.jadual&referrer=utm_source%3Dportfolio%26utm_medium%3Dsite"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 border-2 border-border px-4 py-2 text-xs tracking-[0.15em] uppercase font-black hover:translate-x-[3px] hover:translate-y-[3px] transition-all"
+              style={{ background: 'var(--secondary-background)' }}
+            >
+              On Google Play · 500+ downloads <ArrowUpRight size={14} />
+            </a>
           </div>
 
           <FloatingPhones phones={JADUAL_PHONES} />

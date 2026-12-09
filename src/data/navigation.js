@@ -1,4 +1,4 @@
-import { FaHome, FaUser, FaProjectDiagram, FaTerminal, FaBell, FaCalendarAlt, FaWindowMaximize, FaCode, FaEnvelope } from 'react-icons/fa';
+import { FaHome, FaUser, FaProjectDiagram, FaTerminal, FaCalendarAlt, FaWindowMaximize, FaCode, FaEnvelope } from 'react-icons/fa';
 
 // Navigation utility function
 const scrollToSection = (sectionId) => {
@@ -31,12 +31,6 @@ export const navItems = [
     label: 'haro',
     sectionId: 'haro',
     onClick: () => scrollToSection('haro')
-  },
-  {
-    iconComponent: FaBell,
-    label: 'sampai',
-    sectionId: 'sampai',
-    onClick: () => scrollToSection('sampai')
   },
   {
     iconComponent: FaCalendarAlt,
